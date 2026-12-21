@@ -1,0 +1,23 @@
+2026-12-22 00:10:40 +0500
+-- по одному, браузер
+00:10:40 browser1 code=200 ttfb=0.457783
+00:10:42 browser2 code=200 ttfb=0.185280
+00:10:44 browser3 code=200 ttfb=0.422360
+-- 6 одновременно, браузер
+00:10:46 browser4 code=503 ttfb=0.184798
+00:10:46 browser2 code=503 ttfb=0.217930
+00:10:46 browser6 code=503 ttfb=0.177331
+00:10:46 browser1 code=200 ttfb=0.197813
+00:10:46 browser3 code=200 ttfb=1.185017
+00:10:46 browser5 code=200 ttfb=0.656881
+-- 6 одновременно, имена роботов
+00:11:02 PerplexityBot code=503 ttfb=0.199480
+00:11:02 bingbot code=503 ttfb=0.250797
+00:11:02 GPTBot code=503 ttfb=0.246076
+00:11:02 OAI-SearchBot code=200 ttfb=0.213756
+00:11:02 Googlebot code=200 ttfb=0.805619
+00:11:02 ClaudeBot code=200 ttfb=1.266200
+-- снова по одному
+00:11:12 browser code=200 ttfb=0.214595
+00:11:14 bingbot code=200 ttfb=0.187660
+00:11:16 PerplexityBot code=200 ttfb=0.200846
