@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 21 Dec 2026 11:39:21 GMT
+Content-Type: text/xml
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=30
+Vary: Accept-Encoding
+Last-Modified: Fri, 18 Dec 2026 15:17:04 GMT
+ETag: W/"6b254e70-718"
+X-Frame-Options: SAMEORIGIN
+Content-Encoding: gzip
+

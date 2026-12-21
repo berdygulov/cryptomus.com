@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 21 Dec 2026 11:39:21 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=30
+X-Content-Type-Options: nosniff
+x-middleware-rewrite: /en
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+link: </_next/static/css/cabc71c18e04373c.css>; rel=preload; as="style", </_next/static/css/7be0910649cc7b80.css>; rel=preload; as="style", </_next/static/css/aeea45fa09a7cc36.css>; rel=preload; as="style", </_next/static/css/3d7598f220d7950b.css>; rel=preload; as="style", </_next/static/css/15a92757befc3859.css>; rel=preload; as="style", </_next/static/css/9e9f2efd6b83a0d3.css>; rel=preload; as="style", </_next/static/css/fb9d0601f70053e9.css>; rel=preload; as="style", </_next/static/css/c5de5a8307a9cfcf.css>; rel=preload; as="style", </_next/static/css/86e881d0b38fdb4f.css>; rel=preload; as="style"
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+Content-Encoding: gzip
+X-Frame-Options: SAMEORIGIN
+

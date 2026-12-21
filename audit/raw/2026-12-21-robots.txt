@@ -1,0 +1,30 @@
+User-agent: *
+Disallow: /*?
+Disallow: *?s=
+Disallow: *&s=
+Disallow: /search
+Disallow: /author/
+Disallow: */rss
+Disallow: /account/
+Disallow: */transactions
+Disallow: /pa/price
+Disallow: /kk/price
+Disallow: /uz/price
+Disallow: /*]*
+
+Allow: */uploads
+Allow: /*/*.js
+Allow: /*/*.css
+Allow: *utm*
+
+Sitemap: https://cryptomus.com/sitemap.xml
+
+User-agent: ia_archiver
+Disallow: */aml
+Disallow: */privacy
+Disallow: */tos
+
+User-agent: ia_archiver-web.archive.org
+Disallow: */aml
+Disallow: */privacy
+Disallow: */tos
