@@ -31,11 +31,11 @@
 | [3](#p3) | У `www.cryptomus.com` нет DNS-записи | 🟠 ⚡ | Админ | 📝 [ТЗ передано](tasks/2026-12-28-dev-tasks.md#1) |
 | [4](#p4) | Core Web Vitals на мобильных не пройдены | 🟠 | Разработчик | ⬜ Не начато |
 | [5](#p5) | robots.txt закрывает все URL с параметрами | 🟠 | Разработчик | ⬜ Не начато |
-| [6](#p6) | Ошибки в sitemap | 🟠 ⚡ | Разработчик | 📝 [ТЗ передано](tasks/2026-12-28-dev-tasks.md#3) |
-| [7](#p7) | Одинаковый рейтинг в разметке на всех страницах вне блога | 🟠 ⚡ | Разработчик, SEO | 📝 [ТЗ передано](tasks/2026-12-28-dev-tasks.md#5) |
+| [6](#p6) | Ошибки в sitemap | 🟠 | Разработчик | ⬜ Не начато |
+| [7](#p7) | Одинаковый рейтинг в разметке на всех страницах вне блога | 🟠 ⚡ | Разработчик, SEO | 📝 [ТЗ передано](tasks/2026-12-28-dev-tasks.md#3) |
 | [8](#p8) | Нет H1 на важных страницах | 🟠 | Разработчик | ⬜ Не начато |
 | [9](#p9) | FAQ: опечатка в title, description повторяет title, мало текста | 🟠 | Разработчик, контент | ⬜ Не начато |
-| [10](#p10) | Битые обратные ссылки, в основном на документацию | 🟠 ⚡ | Разработчик | 📝 [ТЗ передано](tasks/2026-12-28-dev-tasks.md#4) |
+| [10](#p10) | Битые обратные ссылки, в основном на документацию | 🟠 | Разработчик | ⬜ Не начато |
 | [11](#p11) | Неверный код языка `lang="tw"` | 🟡 | Разработчик | ⬜ Не начато |
 | [12](#p12) | Несуществующие адреса уводят редиректом вместо 404 | 🟡 | Разработчик | ⬜ Не начато |
 | [13](#p13) | Длинные title и description | 🟡 | SEO | ⬜ Не начато |
@@ -72,7 +72,17 @@
 | 6 одновременно, имена роботов | 3 — 200, 3 — 503 |
 | Снова по одному: браузер, bingbot, PerplexityBot | 3 из 3 — 200 |
 
-Ошибка зависит от числа одновременных запросов, а не от имени робота. Похоже на лимит с одного IP, примерно 3 запроса одновременно, подтвердить должен админ. Если лимит действует и на поисковых роботов, это серьёзно: у сайта 21 тыс. адресов. [Замеры](audit/raw/2026-12-22-parallel-requests.txt).
+**Влияет ли имя робота: замер 22.12 (22:19–22:25, GMT+5), пачки по 6 одновременных запросов:**
+
+| Имя | Пачек | 200 | 503 |
+|---|---|---|---|
+| Браузер | 10 | 35 | 25 |
+| Googlebot | 10 | 38 | 22 |
+| bingbot | 5 | 15 | 15 |
+
+Имя робота не влияет: обычный результат у всех — 3 ответа 200 и 3 ответа 503. Больше 200 бывает и у браузера, и у Googlebot, когда часть соединений устанавливается с задержкой и запросы растягиваются по времени.
+
+Ограничен темп запросов, а не их одновременность: успешные ответы идут с шагом 0,5 с. Похоже на `limit_req` в nginx: около 2 запросов в секунду с одного IP и очередь на 2, остальные сразу получают 503. Точные настройки должен подтвердить админ. Есть ли исключение по IP для настоящих роботов, снаружи не видно. Если его нет, это серьёзно: у сайта 21 тыс. адресов. Замеры: [первый](audit/raw/2026-12-22-parallel-requests.txt), [по именам](audit/raw/2026-12-22-parallel-requests-by-ua.txt).
 
 **Google сайт открывает:** проверено 21.12 через [Rich Results Test](https://search.google.com/test/rich-results), поэтому приоритет снижен с 🔴 до 🟠. Тест загружает одну страницу и не показывает, что происходит при массовом обходе.
 
@@ -190,19 +200,44 @@ http://cryptomus.com/index.html   -> 301 https://cryptomus.com/
 <a id="p10"></a>
 ## 10. Битые обратные ссылки 🟠
 
-Ahrefs видит ссылки без nofollow на адреса с кодом 404. Коды 404 перепроверены вручную 22.12.
+Другие сайты ссылаются на адреса с ответом 404. Источник — отчёт Ahrefs «Broken backlinks» (без спама, 200 ссылок, список неполный), коды ответа и страницы-источники проверены 22.12.
 
-| Адрес | Откуда (DR) | Куда направить |
+Основной сайт, `cryptomus.com`:
+
+| Старый адрес | Новый адрес | Кто ссылается (DR) |
 |---|---|---|
-| doc.cryptomus.com/merchant-api/general/getting-api-keys | pkg.go.dev (91) | текущая страница о ключах API |
-| doc.cryptomus.com/payments/webhook | rubydoc.info (79) | текущая страница о webhook |
-| cryptomus.com/dashboard | aikeedo.mintlify.app (79) | app.cryptomus.com |
-| cryptomus.com/terms | apievangelist.com (70), apis.io (56) | /tos |
-| cryptomus.com/ru/faq/what-is-crypomus | boxexchanger.net (60) | /ru/faq/what-is-cryptomus |
-| doc.cryptomus.com/getting-started/request-format | rdoc.info (58) | текущая страница о формате запросов |
-| doc.cryptomus.com/payments/creating-invoice | fazt.dev (30) | текущая страница о создании счёта |
+| `/dashboard` | `https://app.cryptomus.com/` | aikeedo.mintlify.app (79), docs.aikeedo.com (38) |
+| `/terms` | `https://cryptomus.com/tos` | apis.apievangelist.com (70), apis.io (57) |
+| `/payment-gateway` | `https://cryptomus.com/gateway` | settlematic.com (0,9) |
+| `/uk/faq/what-is-crypomus`, то же для `/ko/`, `/fa/` и `/ru/` | `/faq/what-is-cryptomus` на том же языке | cryptomus.io (28), больше 100 ссылок |
+| `/currencies` | страница со списком монет ❓ | aikeedo.mintlify.app (79), docs.aikeedo.com (38) |
+| `/settings` | настройки в личном кабинете ❓ | github.com (97), nofollow |
+| `/roadmap` | ❓ | blockspot.io (66), nofollow |
 
-**Что сделать:** поставить 301. Похоже, при переезде документации старые адреса не перенаправили.
+Документация, `doc.cryptomus.com`:
+
+| Старый адрес | Новый адрес | Кто ссылается (DR) |
+|---|---|---|
+| `/merchant-api/general/getting-api-keys` | `/merchant-api/getting-api-keys` | pkg.go.dev (91), через `/business/general/getting-api-keys` |
+| `/getting-started/getting-api-keys` | `/merchant-api/getting-api-keys` | libraries.io (75), nofollow |
+| `/payments/creating-invoice` | `/merchant-api/payments/creating-invoice` | rubydoc.info (79), rdoc.info (58), fazt.dev (30); pypi.org (92), nofollow |
+| `/payments/webhook` | `/merchant-api/payments/webhook` | rubydoc.info (79) |
+| `/payments/payment-history`, `/payments/payment-information`, `/payments/creating-static` | тот же путь с `/merchant-api` в начале ❓ | rubydoc.info (79), rdoc.info (58) |
+| `/payments/payment-statuses` | тот же путь с `/merchant-api` в начале ❓ | packagist.org (88), nofollow |
+| `/getting-started/request-format` | страница о формате запросов ❓ | rubydoc.info (79), rdoc.info (58); ru.stackoverflow.com (92), nofollow |
+| `/general/request` | страница о формате запросов ❓ | pypi.org (92), packagist.org (88), libraries.io (75), все nofollow |
+| `/merchant-api`, то же для `/ko/`, `/fa/` и `/ru/` | первая страница раздела API ❓ | pypi.org (92), libraries.io (75), nofollow; cryptomus.io (28) |
+| `/merchant-api/discount/list` | страница о скидках ❓ | pkg.go.dev (91) |
+| `/merchant-api/reference` | ❓ | lowendtalk.com (73), nofollow |
+
+❓ — новый адрес подтвердить у команды документации или продукта. Код 404 у `/payments/payment-*`, `/payments/creating-static`, `/merchant-api/reference` и `/ru/merchant-api` — по данным Ahrefs, перед настройкой проверить.
+
+**Влияние:** разработчики, которые подключают API, попадают на ошибку, теряется часть веса ссылок. Для SEO эффект небольшой: ссылок без nofollow мало, а DR показывает силу всего домена, а не страницы со ссылкой.
+
+**Что сделать:**
+- поставить 301 на страницы по той же теме с ответом 200. На главную не перенаправлять: Google посчитает это той же 404. Если подходящей страницы нет, оставить 404;
+- для `/payments/*` сделать общее правило на `/merchant-api/payments/*`, если структура страниц совпадает;
+- адреса `/business/*` сейчас ведут кодом 308 на `/merchant-api/*`, часть из них заканчивается на 404 — направить сразу на итоговую страницу.
 
 <a id="p11"></a>
 ## 11. Код языка для Тайваня 🟡
