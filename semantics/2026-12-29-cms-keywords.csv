@@ -1,0 +1,69 @@
+﻿CMS;Есть на /plugins;Запрос;Частотность США;Частотность в мире;Сложность KD;Потенциал трафика США;Примечание
+WooCommerce / WordPress;да;woocommerce crypto payments;150;700;16;350;
+WooCommerce / WordPress;да;woocommerce crypto payment gateway;100;300;;;
+WooCommerce / WordPress;да;woocommerce crypto;100;150;20;350;
+WooCommerce / WordPress;да;woocommerce bitcoin;90;150;9;350;
+WooCommerce / WordPress;да;wordpress crypto plugin;80;150;0;;
+WooCommerce / WordPress;да;woocommerce bitcoin plugin;60;100;23;;
+WooCommerce / WordPress;да;woocommerce crypto payment plugin;30;90;;;
+WooCommerce / WordPress;да;wordpress crypto payment plugin;20;90;;;
+WooCommerce / WordPress;да;wordpress bitcoin plugin;70;90;25;;
+WooCommerce / WordPress;да;wordpress crypto payment gateway;10;60;;;
+WooCommerce / WordPress;да;woocommerce crypto plugin;30;60;;;
+WooCommerce / WordPress;да;woocommerce bitcoin payment;30;50;;;
+Shopify;нет;shopify crypto payments;150;300;42;350;
+Shopify;нет;shopify bitcoin;60;90;51;350;
+Shopify;нет;shopify crypto payment gateway;10;80;;;
+Shopify;нет;shopify bitcoin plugin;70;80;;;
+Shopify;нет;shopify bitcoin payment;40;60;;;
+WHMCS;да;whmcs bitcoin;200;200;6;60;
+WHMCS;да;whmcs crypto payment;40;60;;;
+WHMCS;да;whmcs crypto;30;50;;;
+WHMCS;да;crypto payment gateway module for whmcs;20;20;;;
+WHMCS;да;whmcs crypto payment gateway;0;10;;;
+PrestaShop;да;prestashop bitcoin plugin;70;90;;;
+PrestaShop;да;accept crypto payments with prestashop plugin;10;30;0;;
+PrestaShop;да;prestashop crypto payment plugin;10;30;;;
+PrestaShop;да;prestashop crypto payment;10;20;;;
+PrestaShop;да;prestashop bitcoin;0;20;;;
+PrestaShop;да;crypto payment gateway module for prestashop;20;20;;;
+PrestaShop;да;prestashop crypto;0;10;;;
+OpenCart;да;opencart bitcoin;50;70;;;
+OpenCart;да;opencart bitcoin payment;30;40;;;
+OpenCart;да;opencart crypto;0;10;;;
+OpenCart;да;opencart crypto payment;0;0;;;
+Magento;да;magento bitcoin;30;40;;;
+Magento;да;crypto plugin for magento;20;20;;;
+Magento;да;magento crypto;0;10;;;
+Magento;да;magento crypto payment;0;0;;;
+Ecwid;нет;ecwid bitcoin;20;30;;;
+Ecwid;нет;ecwid crypto;0;0;;;
+BigCommerce;да;bigcommerce bitcoin;20;20;;;
+BigCommerce;да;bigcommerce crypto;0;0;;;
+XenForo;да;xenforo bitcoin;10;10;;;
+Wix;нет;wix crypto payments;10;10;;;
+Wix;нет;wix bitcoin;0;10;;;
+Webflow;нет;webflow crypto payments;10;10;;;
+Odoo;нет;odoo bitcoin;0;10;;;
+Odoo;нет;odoo crypto;0;0;;;
+Easy Digital Downloads;да;easy digital downloads bitcoin;0;0;;;
+VirtueMart (Joomla);да;virtuemart crypto;0;0;2;;
+VirtueMart (Joomla);да;virtuemart bitcoin;0;0;1;;
+VirtueMart (Joomla);да;joomla bitcoin;0;0;;;
+Squarespace;нет;squarespace bitcoin;0;0;;;
+Drupal;нет;drupal bitcoin;0;0;;;
+Shopware;нет;shopware bitcoin;0;0;;;
+BillManager;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+RootPanel;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+PHPShop;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Tilda;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Clientexec;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Webasyst;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+HostBill;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Azuriom;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Invision Community;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Blesta;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+WISECP;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+CS-Cart;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Watbot;да;;;;;;Ahrefs не вернул данных по проверенным запросам
+Amember;да;;;;;;Ahrefs не вернул данных по проверенным запросам
