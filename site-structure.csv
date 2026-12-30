@@ -1,0 +1,28 @@
+﻿Раздел,Тип,Группа,Что внутри,Вложенных страниц,Пример,Примечание
+/buy,Хаб,Продукты,"Покупка криптовалюты за USDT и USDC, страницы по монетам",14,https://cryptomus.com/buy/bitcoin,В меню сайта называется «Buy by Card»
+/wallet,Хаб,Продукты,"Онлайн-кошелёк, страницы по монетам",18,https://cryptomus.com/wallet/bitcoin,
+/convert,Хаб,Продукты,"Конвертер и калькулятор, страницы по парам с USDT",28,https://cryptomus.com/convert/btc/usdt,
+/staking,Хаб,Продукты,"Стейкинг, страницы по монетам",5,https://cryptomus.com/staking/trx,
+/exchange,Хаб,Продукты,"Биржа, торговые пары в /exchange/trading/",98,https://cryptomus.com/exchange/trading/BTC_USDT,
+/gateway,Хаб,Для бизнеса,"Платёжный шлюз, страницы по монетам",15,https://cryptomus.com/gateway/usdt,
+/fees,Хаб,Для бизнеса,Комиссии платёжного шлюза и торговли на бирже,2,https://cryptomus.com/fees/payment,Нет в sitemap. Сам /fees перенаправляет на /fees/trading
+/price,Хаб,Ресурсы,"Курсы: монеты в /price/coin/, списки по валютам и монетам в /price/main/",1034,https://cryptomus.com/price/coin/bitcoin,862 монеты и 172 списка. Сам /price перенаправляет на /price/main
+/explorer,Хаб,Ресурсы,"Обозреватель блокчейнов, страницы по сетям",6,https://cryptomus.com/explorer/ethereum,
+/blog,Хаб,Ресурсы,Статьи и новости,831,https://cryptomus.com/blog/usdt-vs-usdc-what-is-the-difference,
+/faq,Хаб,Ресурсы,Вопросы и ответы,78,https://cryptomus.com/faq/what-is-cryptomus,Сам /faq перенаправляет на первый вопрос
+/aml-checker,Хаб,Нет в меню и подвале,"Бесплатная AML-проверка кошелька или транзакции, отдельно страница для бизнеса",1,https://cryptomus.com/aml-checker/business,
+/earn,Страница,Продукты,"Обзор способов заработка: стейкинг, реферальная программа, конвертер",,https://cryptomus.com/earn,
+/processing,Страница,Для бизнеса,Криптопроцессинг: приём платежей в криптовалюте,,https://cryptomus.com/processing,
+/plugins,Страница,Для бизнеса,Плагины для интернет-магазинов,,https://cryptomus.com/plugins,
+/white_label,Страница,Для бизнеса,Платёжный шлюз под брендом клиента (white label),,https://cryptomus.com/white_label,
+/mass-payout,Страница,Для бизнеса,Массовые выплаты в криптовалюте,,https://cryptomus.com/mass-payout,
+/markets,Страница,Ресурсы,"Торговые пары биржи, лидеры роста, падения и объёма",,https://cryptomus.com/markets,
+/affiliate,Страница,Компания,Партнёрская программа,,https://cryptomus.com/affiliate,
+/brand-guideline,Страница,Компания,"Брендбук: логотип, фирменный стиль",,https://cryptomus.com/brand-guideline,
+/contacts,Страница,Компания,Контакты отделов,,https://cryptomus.com/contacts,
+/tos,Страница,Юридические,Условия использования,,https://cryptomus.com/tos,Нет в sitemap
+/aml,Страница,Юридические,Политика AML,,https://cryptomus.com/aml,Нет в sitemap
+/privacy,Страница,Юридические,Политика конфиденциальности,,https://cryptomus.com/privacy,
+/app,Страница,Нет в меню и подвале,Мобильное приложение для iOS и Android,,https://cryptomus.com/app,
+/broker,Страница,Нет в меню и подвале,Брокерская программа: бонусы с комиссий за привлечённых пользователей,,https://cryptomus.com/broker,
+/market-maker,Страница,Нет в меню и подвале,Программа для маркетмейкеров биржи,,https://cryptomus.com/market-maker,

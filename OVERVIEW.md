@@ -39,7 +39,7 @@
 ## Сайт и техника
 - **Стек:** Next.js, nginx, отрисовка на сервере
 - **Аналитика:** Google Tag Manager, Google Analytics, Яндекс.Метрика, Microsoft Clarity; рекламные пиксели Google Ads, TikTok, Facebook, X
-- **Sitemap:** https://cryptomus.com/sitemap.xml — 22 файла по языкам, 21 290 адресов на 21.12 (позже 19 772); в английской версии 74 % — блог. Отдельно, вне основного файла: `/price/sitemap.xml` (21 976 адресов) и `/exchange/sitemap.xml` (2 156)
+- **Sitemap:** https://cryptomus.com/sitemap.xml — основные разделы на 22 языках (18 958 адресов, в английской версии 81 % — блог) и `/price/` на 19 языках. Полный список `/price/` — `/price/sitemap.xml` (21 888 адресов, 22 языка). `/exchange/` в основной файл не входит: `/exchange/sitemap.xml` (2 156). Всего 43 002 адреса, разделы — в [SITE-STRUCTURE.md](SITE-STRUCTURE.md)
 
 ## Стартовые показатели (Ahrefs, 20.12.2026)
 
